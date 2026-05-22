@@ -1,0 +1,17 @@
+{
+  "name": "site-cabeleireiro-gravity-tech",
+  "version": "1.0.0",
+  "description": "Web Service & SaaS Simulator para Salões de Beleza Premium - desenvolvido pela Gravity Tech",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx lite-server"
+  },
+  "keywords": [
+    "salon",
+    "saas",
+    "booking",
+    "premium"
+  ],
+  "author": "Gravity Tech",
+  "license": "ISC"
+}

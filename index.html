@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Tech - Soluções Digitais para Salões de Beleza Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================================================== -->
+    <!-- 1. LANDING PAGE PRINCIPAL                                -->
+    <!-- ======================================================== -->
+    <div id="landing-page" class="page-section page-active">
+        
+        <!-- Header -->
+        <header class="lp-header">
+            <div class="logo-container">
+                <!-- Custom Stylized G Logo with Orbital Ring representing Gravity Tech -->
+                <svg class="logo-icon" viewBox="0 0 100 100" style="width: 45px; height: 45px;">
+                    <defs>
+                        <linearGradient id="g-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#4285F4" />
+                            <stop offset="50%" stop-color="#00E5FF" />
+                            <stop offset="100%" stop-color="#7B1FA2" />
+                        </linearGradient>
+                        <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#7B1FA2" stop-opacity="0.8" />
+                            <stop offset="50%" stop-color="#4285F4" stop-opacity="0.9" />
+                            <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.5" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Diagonal Orbital Ring -->
+                    <ellipse cx="50" cy="50" rx="42" ry="12" fill="none" stroke="url(#ring-grad)" stroke-width="4" transform="rotate(-30, 50, 50)" />
+                    <!-- Stylized Italic G -->
+                    <path d="M 68 32 
+                             C 58 20, 38 20, 28 32 
+                             C 18 44, 18 64, 28 76 
+                             C 38 88, 58 88, 68 76 
+                             C 75 69, 78 58, 75 50 
+                             L 46 50 
+                             L 46 59 
+                             L 65 59 
+                             C 64 66, 58 72, 50 72 
+                             C 40 72, 34 65, 34 54 
+                             C 34 43, 40 36, 50 36 
+                             C 56 36, 62 40, 65 46 
+                             L 74 38 
+                             C 72 35, 70 33, 68 32 Z" 
+                          fill="url(#g-grad)" />
+                    <!-- Particle dots on orbit -->
+                    <circle cx="20" cy="30" r="2.5" fill="#00E5FF" />
+                    <circle cx="82" cy="65" r="2" fill="#7B1FA2" />
+                    <circle cx="78" cy="22" r="1.5" fill="#4285F4" />
+                </svg>
+                <div>
+                    <span class="logo-text" style="font-family: var(--font-sans); font-weight: 700; letter-spacing: 0.05em; font-size: 1.3rem;">GRAVITY TECH</span>
+                    <span class="logo-subtitle">Presença Premium</span>
+                </div>
+            </div>
+            <ul class="lp-nav">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#quotes">Posicionamento</a></li>
+                <li><a href="#planos">Planos</a></li>
+            </ul>
+            <div class="lp-auth-btns">
+                <button onclick="navigateTo('auth', 'login')" class="btn btn-secondary" style="padding: 0.6rem 1.5rem; margin-right: 1rem;">Entrar</button>
+                <button onclick="navigateTo('auth', 'register')" class="btn btn-primary" style="padding: 0.6rem 1.5rem;">Criar Conta</button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Seu salão merece uma <span>presença digital</span> tão linda quanto o seu trabalho.</h1>
+                    <p class="hero-subtitle">Criamos experiências premium de agendamento online e sites sob medida para marcas de beleza que buscam sofisticação e resultados.</p>
+                    <div class="hero-btns">
+                        <a href="#planos" class="btn btn-primary">Ver Planos</a>
+                        <button onclick="navigateTo('auth', 'register', 'elegance-trial')" class="btn btn-secondary">Experimentar Teste Grátis</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quotes Section -->
+        <section id="quotes" class="quote-section">
+            <div class="quote-container">
+                <div class="quote-icon">“</div>
+                <h2 class="quote-text">Transformamos salões em marcas elegantes no digital. Mais beleza, mais clientes, mais resultados.</h2>
+                <span class="quote-author">Gravity Tech Design System</span>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="planos" class="plans-section">
+            <div class="section-header">
+                <span class="section-subtitle">Nossas Assinaturas Mensais</span>
+                <h2 class="section-title">Escolha o posicionamento perfeito para o seu salão</h2>
+            </div>
+            
+            <div class="plans-grid">
+                <!-- Plano Essencial -->
+                <div class="plan-card">
+                    <h3 class="plan-name">Essencial</h3>
+                    <p class="plan-desc">Para salões que querem começar no digital com elegância.</p>
+                    <div class="plan-price">
+                        <span class="currency">R$</span>
+                        <span class="amount">297,99</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Site profissional e responsivo
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Agendamento online básico
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Botão direto para WhatsApp
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Apresentação dos serviços
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Galeria de fotos
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Layout clean premium
+                        </li>
+                        <li class="excluded">
+                            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+                            Catálogo interativo de produtos
+                        </li>
+                        <li class="excluded">
+                            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+                            Loja virtual & Pagamento online
+                        </li>
+                    </ul>
+                    <button onclick="navigateTo('auth', 'register', 'essencial')" class="btn btn-secondary">Assinar Plano</button>
+                </div>
+
+                <!-- Plano Elegance -->
+                <div class="plan-card popular">
+                    <span class="plan-badge">Mais Escolhido</span>
+                    <h3 class="plan-name">Elegance</h3>
+                    <p class="plan-desc">Para salões que desejam crescer e se posicionar como grifes de beleza.</p>
+                    <div class="plan-price">
+                        <span class="currency">R$</span>
+                        <span class="amount">597,99</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <div class="trial-highlight" style="color: var(--color-text-main); font-weight:500;">
+                        Teste grátis por 15 dias e ajude-nos avaliando os recursos!
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <strong>Tudo do Essencial</strong>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Catálogo interativo de produtos
+                        </li>
+
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Área de depoimentos de clientes
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            Customização de cores visuais
+                        </li>
+                        <li class="excluded">
+                            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+                            Loja virtual com Checkout
+                        </li>
+                    </ul>
+                    <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                        <button onclick="navigateTo('auth', 'register', 'elegance-trial')" class="btn btn-primary">Teste Grátis por 15 Dias</button>
+                        <button onclick="navigateTo('auth', 'register', 'elegance')" class="btn btn-secondary">Assinar Plano</button>
+                    </div>
+                </div>
+
+                <!-- Plano Diamond -->
+                <div class="plan-card" style="opacity: 0.85; position: relative;">
+                    <div style="position: absolute; top: 12px; right: 12px; background-color: var(--color-bronze); color: white; padding: 2px 8px; border-radius: 4px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Breve</div>
+                    <h3 class="plan-name">Diamond</h3>
+                    <p class="plan-desc">A experiência digital premium e completa para grandes marcas.</p>
+                    <div class="plan-price" style="margin-bottom: 2rem;">
+                        <span class="amount" style="font-size: 1.8rem; letter-spacing: 0.05em; color: var(--color-bronze); text-transform: uppercase;">Em Desenvolvimento</span>
+                    </div>
+                    <p style="font-size: 0.8rem; line-height: 1.5; color: var(--color-text-muted); margin-bottom: 2.5rem; text-align: center; font-family: var(--font-sans);">
+                        Estamos preparando recursos incríveis como Loja Virtual Integrada com Checkout, Programa de Fidelidade Digital Avançado e Automações automáticas via WhatsApp para levar o seu negócio ao próximo nível.
+                    </p>
+                    <button disabled class="btn btn-secondary" style="width: 100%; cursor: not-allowed; background-color: rgba(197, 168, 128, 0.05); border-color: rgba(197, 168, 128, 0.2); color: var(--color-text-muted);">Indisponível no Momento</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="lp-footer">
+            <div class="logo-container" style="justify-content: center; margin-bottom: 1.5rem;">
+                <!-- Customized Gravity Tech G Logo for Footer -->
+                <svg viewBox="0 0 100 100" style="width: 36px; height: 36px; margin-right: 8px;">
+                    <ellipse cx="50" cy="50" rx="42" ry="12" fill="none" stroke="#FAF7F2" stroke-width="4" transform="rotate(-30, 50, 50)" opacity="0.6"/>
+                    <path d="M 68 32 C 58 20, 38 20, 28 32 C 18 44, 18 64, 28 76 C 38 88, 58 88, 68 76 C 75 69, 78 58, 75 50 L 46 50 L 46 59 L 65 59 C 64 66, 58 72, 50 72 C 40 72, 34 65, 34 54 C 34 43, 40 36, 50 36 C 56 36, 62 40, 65 46 L 74 38 C 72 35, 70 33, 68 32 Z" fill="#C5A880" />
+                </svg>
+                <span class="logo-text">GRAVITY TECH</span>
+            </div>
+            <p>Criando experiências que conectam salões premium aos seus clientes ideias.</p>
+            <div class="gravity-signature">
+                Desenvolvido e criado pela empresa <strong>Gravity Tech</strong> © 2026. Todos os direitos reservados.
+            </div>
+        </footer>
+
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- 2. TELA DE LOGIN / CADASTRO E RECUPERAÇÃO                -->
+    <!-- ======================================================== -->
+    <div id="auth-page" class="page-section">
+        <div class="auth-wrapper">
+            <div class="auth-card">
+                
+                <!-- Shared Brand Header -->
+                <div class="auth-brand" style="display: flex; flex-direction: column; align-items: center; text-align: center; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                    <!-- Custom Stylized G Logo with Orbital Ring representing Gravity Tech -->
+                    <svg viewBox="0 0 100 100" style="width: 48px; height: 48px; margin-bottom: 0.5rem;">
+                        <defs>
+                            <linearGradient id="auth-g-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#4285F4" />
+                                <stop offset="50%" stop-color="#00E5FF" />
+                                <stop offset="100%" stop-color="#7B1FA2" />
+                            </linearGradient>
+                            <linearGradient id="auth-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#7B1FA2" stop-opacity="0.8" />
+                                <stop offset="50%" stop-color="#4285F4" stop-opacity="0.9" />
+                                <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.5" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Diagonal Orbital Ring -->
+                        <ellipse cx="50" cy="50" rx="42" ry="12" fill="none" stroke="url(#auth-ring-grad)" stroke-width="4" transform="rotate(-30, 50, 50)" />
+                        <!-- Stylized Italic G -->
+                        <path d="M 68 32 C 58 20, 38 20, 28 32 C 18 44, 18 64, 28 76 C 38 88, 58 88, 68 76 C 75 69, 78 58, 75 50 L 46 50 L 46 59 L 65 59 C 64 66, 58 72, 50 72 C 40 72, 34 65, 34 54 C 34 43, 40 36, 50 36 C 56 36, 62 40, 65 46 L 74 38 C 72 35, 70 33, 68 32 Z" fill="url(#auth-g-grad)" />
+                    </svg>
+                    <div>
+                        <span style="font-family: var(--font-sans); font-weight: 700; letter-spacing: 0.05em; font-size: 1.15rem; color: var(--color-text-main); display: block; line-height: 1.2;">GRAVITY TECH</span>
+                        <span style="font-size: 0.65rem; color: var(--color-gold); text-transform: uppercase; letter-spacing: 0.15em; display: block; margin-top: 2px; font-weight: 600;">Presença Premium</span>
+                    </div>
+                </div>
+                <!-- LOGIN SUBPAGE -->
+                <div id="auth-login-subpage" class="auth-subpage active">
+                    <div class="auth-header">
+                        <h2>Acesso ao Painel</h2>
+                        <p>Identifique-se para gerenciar o seu salão</p>
+                    </div>
+                    <form id="login-form" onsubmit="handleAuthSubmit(event, 'login')">
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="login-email">E-mail de Cadastro</label>
+                            <input type="email" id="login-email" name="email" autocomplete="username" class="auth-input" placeholder="seuemail@salao.com" required>
+                        </div>
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="login-password">Senha</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="login-password" name="password" autocomplete="current-password" class="auth-input" placeholder="••••••••" required>
+                                <button type="button" class="password-toggle" onclick="togglePasswordVisibility('login-password', this)" aria-label="Mostrar ou ocultar senha">
+                                    <svg class="eye-icon-open" viewBox="0 0 24 24" width="20" height="20">
+                                        <path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                                    </svg>
+                                    <svg class="eye-icon-closed" viewBox="0 0 24 24" width="20" height="20" style="display: none;">
+                                        <path fill="currentColor" d="M12 7c-2.76 0-5 2.24-5 5 0 .65.13 1.26.36 1.82l2.92-2.92c.16-.16.38-.26.62-.26.49 0 .89.4.89.89 0 .24-.1.46-.26.62l-2.92 2.92c.56.23 1.17.36 1.82.36 2.76 0 5-2.24 5-5 0-2.76-2.24-5-5-5zm0-4.5c-5 0-9.27 3.11-11 7.5 1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zm0 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                                        <path d="M2 2l20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="auth-helper-row">
+                            <label class="auth-checkbox-label">
+                                <input type="checkbox" class="auth-checkbox"> Lembrar-me
+                            </label>
+                            <button type="button" onclick="switchAuthSubpage('recover')" class="btn-link">Esqueceu a senha?</button>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.9rem;">Entrar no Sistema</button>
+                    </form>
+                </div>
+
+                <!-- REGISTER SUBPAGE -->
+                <div id="auth-register-subpage" class="auth-subpage">
+                    <div class="auth-header">
+                        <h2>Criar Cadastro</h2>
+                        <p>Inicie a modernização da sua marca de beleza</p>
+                    </div>
+                    <form id="register-form" onsubmit="handleAuthSubmit(event, 'register')">
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="reg-salon">Nome do Salão</label>
+                            <input type="text" id="reg-salon" name="salon" autocomplete="organization" class="auth-input" placeholder="Maison de Beauté" required>
+                        </div>
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="reg-email">E-mail do Administrador</label>
+                            <input type="email" id="reg-email" name="email" autocomplete="username" class="auth-input" placeholder="contato@salao.com" required>
+                        </div>
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="reg-password">Senha (min. 6 dígitos)</label>
+                            <div class="password-wrapper">
+                                <input type="password" id="reg-password" name="password" autocomplete="new-password" class="auth-input" placeholder="Digite uma senha forte" required>
+                                <button type="button" class="password-toggle" onclick="togglePasswordVisibility('reg-password', this)" aria-label="Mostrar ou ocultar senha">
+                                    <svg class="eye-icon-open" viewBox="0 0 24 24" width="20" height="20">
+                                        <path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                                    </svg>
+                                    <svg class="eye-icon-closed" viewBox="0 0 24 24" width="20" height="20" style="display: none;">
+                                        <path fill="currentColor" d="M12 7c-2.76 0-5 2.24-5 5 0 .65.13 1.26.36 1.82l2.92-2.92c.16-.16.38-.26.62-.26.49 0 .89.4.89.89 0 .24-.1.46-.26.62l-2.92 2.92c.56.23 1.17.36 1.82.36 2.76 0 5-2.24 5-5 0-2.76-2.24-5-5-5zm0-4.5c-5 0-9.27 3.11-11 7.5 1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zm0 14c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                                        <path d="M2 2l20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="reg-plan">Selecione seu Plano</label>
+                            <select id="reg-plan" name="plan" class="auth-input" style="padding-right: 2rem;">
+                                <option value="essencial">Plano Essencial - R$ 297,99/mês</option>
+                                <option value="elegance-trial" selected>Plano Elegance - Teste de 15 Dias (Grátis)</option>
+                                <option value="elegance">Plano Elegance - R$ 597,99/mês</option>
+                                <option value="diamond" disabled>Plano Diamond - Em Desenvolvimento (Indisponível)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.9rem;">Registrar e Acessar</button>
+                    </form>
+                </div>
+
+                <!-- RECOVER PASSWORD SUBPAGE -->
+                <div id="auth-recover-subpage" class="auth-subpage">
+                    <div class="auth-header">
+                        <h2>Recuperação de Senha</h2>
+                        <p>Insira seu e-mail para receber as instruções</p>
+                    </div>
+                    <form id="recover-form" onsubmit="handleAuthSubmit(event, 'recover')">
+                        <div class="auth-form-group">
+                            <label class="auth-label" for="recover-email">E-mail cadastrado</label>
+                            <input type="email" id="recover-email" name="email" autocomplete="email" class="auth-input" placeholder="seuemail@salao.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.9rem; margin-bottom: 1rem;">Enviar Link de Redefinição</button>
+                        <button type="button" onclick="switchAuthSubpage('login')" class="btn btn-secondary" style="width: 100%; padding: 0.9rem;">Voltar</button>
+                    </form>
+                </div>
+
+                <!-- Google Firebase Provider Integration -->
+                <div class="divider">ou</div>
+                
+                <button onclick="handleGoogleFirebaseLogin()" class="btn btn-google">
+                    <svg viewBox="0 0 24 24">
+                        <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                        <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                        <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.62-.63-1.05-1.39-1.05-2.63z"/>
+                        <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+                    </svg>
+                    Entrar com Google
+                </button>
+
+                <div class="firebase-toggle-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <strong style="font-family: var(--font-sans); letter-spacing: 0.05em; font-size: 0.75rem;">FIREBASE CONNECTION</strong>
+                        <span class="firebase-badge" id="firebase-status-badge">PRONTO</span>
+                    </div>
+                    <p style="font-size: 0.7rem; color: #475569; margin: 0; line-height: 1.3;">Módulo pronto para produção no arquivo app.js</p>
+                </div>
+
+                <div class="auth-footer-text">
+                    <span id="auth-switch-prompt">Não tem uma conta?</span>
+                    <button id="auth-switch-btn" onclick="toggleAuthModes()" class="btn-link">Cadastre-se</button>
+                </div>
+
+                <div style="text-align: center; margin-top: 1.5rem;">
+                    <button onclick="navigateTo('landing')" class="btn-link" style="font-size: 0.85rem; color: var(--color-text-muted);">← Voltar para Home</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- 3. PAINEL DE CONTROLE DO DONO DO SALÃO (DASHBOARD)       -->
+    <!-- ======================================================== -->
+    <div id="dashboard-page" class="page-section">
+        
+        <div class="dash-container">
+            
+            <!-- Sidebar -->
+            <aside class="dash-sidebar">
+                <div class="dash-logo" style="margin-bottom: 2rem;">
+                    <div style="display:flex; align-items:center; gap: 6px; margin-bottom: 5px;">
+                        <!-- Stylized G Logo for Sidebar -->
+                        <svg viewBox="0 0 100 100" style="width: 28px; height: 28px;">
+                            <ellipse cx="50" cy="50" rx="42" ry="12" fill="none" stroke="#FAF7F2" stroke-width="4" transform="rotate(-30, 50, 50)" opacity="0.4"/>
+                            <path d="M 68 32 C 58 20, 38 20, 28 32 C 18 44, 18 64, 28 76 C 38 88, 58 88, 68 76 C 75 69, 78 58, 75 50 L 46 50 L 46 59 L 65 59 C 64 66, 58 72, 50 72 C 40 72, 34 65, 34 54 C 34 43, 40 36, 50 36 C 56 36, 62 40, 65 46 L 74 38 C 72 35, 70 33, 68 32 Z" fill="#C5A880" />
+                        </svg>
+                        <span class="logo-text" style="color: #fff; font-size: 1.15rem; font-family: var(--font-sans); letter-spacing: 0.05em; font-weight: 700;">GRAVITY TECH</span>
+                    </div>
+                    <span class="logo-subtitle" id="dash-active-plan-subtitle" style="font-size: 0.65rem; color: var(--color-gold);">Plano Elegance</span>
+                </div>
+
+                <div class="user-profile" style="margin-bottom: 2rem; padding: 0.8rem;">
+                    <div class="user-avatar" id="dash-avatar">S</div>
+                    <div class="user-info">
+                        <div class="user-name" id="dash-user-name">Salão Elegance</div>
+                        <div class="user-salon" id="dash-salon-email">contato@salao.com</div>
+                    </div>
+                </div>
+
+                <ul class="dash-nav">
+                    <!-- Standard menus -->
+                    <li class="dash-nav-item active" id="nav-resumo" onclick="switchDashboardTab('resumo')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                            Resumo
+                        </a>
+                    </li>
+                    <li class="dash-nav-item" id="nav-equipe" onclick="switchDashboardTab('equipe')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                            Equipe
+                        </a>
+                    </li>
+                    <li class="dash-nav-item" id="nav-servicos" onclick="switchDashboardTab('servicos')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+                            Serviços
+                        </a>
+                    </li>
+                    <li class="dash-nav-item" id="nav-catalogo" onclick="switchDashboardTab('catalogo')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5h-2v-2h2v2zm0-4.5h-2V7h2v6z"/></svg>
+                            Catálogo
+                            <span class="lock-indicator-span"></span>
+                        </a>
+                    </li>
+
+                    <li class="dash-nav-item" id="nav-lojavirtual" onclick="switchDashboardTab('lojavirtual')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                            Loja Virtual
+                            <span class="lock-indicator-span"></span>
+                        </a>
+                    </li>
+                    <li class="dash-nav-item" id="nav-whatsapp" onclick="switchDashboardTab('whatsapp')">
+                        <a href="#">
+                            <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                            Mensagens WA
+                            <span class="lock-indicator-span"></span>
+                        </a>
+                    </li>
+                </ul>
+
+
+
+                <button onclick="handleLogout()" class="btn-logout" style="margin-top: 2rem;">
+                    <svg viewBox="0 0 24 24"><path d="M13 3h-2v10h2V3zm4.72 2.28l-1.41 1.41C18.27 8.25 19 10.04 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-1.96.73-3.75 1.69-5.31l-1.41-1.41C4.09 6.94 3 9.34 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9c0-2.66-1.09-5.06-2.28-6.72z"/></svg>
+                    Sair do Sistema
+                </button>
+            </aside>
+
+            <!-- Main Area -->
+            <main class="dash-main">
+                
+                <!-- Topbar (Plan switcher removed as requested, keeping it realistic for the client) -->
+                <div class="dash-topbar">
+                    <div class="dash-title-section">
+                        <h1 id="dash-section-title">Resumo Geral</h1>
+                    </div>
+                    
+                    <div class="dash-top-actions">
+                        <!-- Active Trial Countdown Indicator -->
+                        <div id="trial-indicator" class="trial-indicator" style="display: none;">
+                            <span class="pulse-dot" style="width: 8px; height: 8px; border-radius: 50%; background-color: #b45309; display: inline-block;"></span>
+                            <span id="trial-days-text">AVALIAÇÃO ELEGANCE: 15 DIAS RESTANTES</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trial Feedback Banner (Emoji removed for professional look) -->
+                <div id="feedback-trial-banner" class="feedback-alert-banner">
+                    <div class="feedback-banner-content">
+                        <span class="feedback-badge" style="background-color: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 0.2rem 0.6rem; font-size: 0.7rem; font-weight: 600;">AVALIAÇÃO ATIVA</span>
+                        <div>
+                            <h4>Você está no período de avaliação do Plano Elegance!</h4>
+                            <p>Compartilhe sua experiência. Seu feedback é vital para as otimizações da <strong>Gravity Tech</strong>.</p>
+                        </div>
+                    </div>
+                    <button onclick="openFeedbackModal()" class="btn btn-feedback-trigger">Enviar Avaliação do Sistema</button>
+                </div>
+
+                <!-- Content Body -->
+                <div class="dash-content-body">
+                    
+                    <!-- TAB: RESUMO (Overview) - REDESIGNED: Agenda & Testimonials directly on main page -->
+                    <section id="dash-section-resumo" class="dash-section active">
+                        
+                        <!-- Quick Stats Row -->
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-header">
+                                    <span class="stat-title">Faturamento Estimado</span>
+                                    <svg class="stat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                                </div>
+                                <div class="stat-value" id="stat-faturamento">R$ 4.250</div>
+                                <div class="stat-footer">Previsão baseada nos agendamentos</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-header">
+                                    <span class="stat-title">Consultas Marcadas</span>
+                                    <svg class="stat-icon" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                                </div>
+                                <div class="stat-value" id="stat-agendamentos">28</div>
+                                <div class="stat-footer">Total de clientes agendados</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-header">
+                                    <span class="stat-title">Acessos ao Seu Site</span>
+                                    <svg class="stat-icon" viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                                </div>
+                                <div class="stat-value" id="stat-views">1.150</div>
+                                <div class="stat-footer">Visitas únicas este mês</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-header">
+                                    <span class="stat-title">Nível de Assinatura</span>
+                                    <svg class="stat-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                                </div>
+                                <div class="stat-value" id="stat-plano-name" style="font-size: 1.4rem; text-transform: uppercase;">ELEGANCE</div>
+                                <div class="stat-footer" style="color: var(--color-gold); font-weight: 500;">Desenvolvido por Gravity Tech</div>
+                            </div>
+                        </div>
+
+                        <!-- Main Workstation: Booking Scheduler and Daily Agenda side-by-side -->
+                        <div class="dash-card">
+                            <div class="booking-sim-grid">
+                                
+                                <!-- Quick Booking Form (No bureaucracy, perfect client simulation) -->
+                                <div>
+                                    <h3 class="card-title" style="border:none; padding:0; margin-bottom: 0.5rem;">Agendamento Rápido</h3>
+                                    <p style="font-size: 0.85rem; margin-bottom: 1.5rem; color: var(--color-text-muted);">
+                                        Simule como seus clientes ou sua recepção agendam horários sem complicação.
+                                    </p>
+                                    <form id="dashboard-booking-form" onsubmit="handleNewBooking(event)" class="booking-form">
+                                        <div class="form-row">
+                                            <div>
+                                                <label class="auth-label">Nome Completo</label>
+                                                <input type="text" id="book-client" class="booking-input" placeholder="Ex: Patrícia Albuquerque" required>
+                                            </div>
+                                            <div>
+                                                <label class="auth-label">Contato (WhatsApp)</label>
+                                                <input type="tel" id="book-phone" class="booking-input" placeholder="(11) 99876-5432" required>
+                                            </div>
+                                        </div>
+                                        <div class="form-row">
+                                            <div>
+                                                <label class="auth-label">Serviço Desejado</label>
+                                                <select id="book-service" class="booking-select">
+                                                    <option value="Corte Feminino Premium">Corte Feminino Premium - R$ 120.00</option>
+                                                    <option value="Escova & Hidratação de Óleo de Argan">Escova & Hidratação de Óleo de Argan - R$ 180.00</option>
+                                                    <option value="Coloração Maison Elegance">Coloração Maison Elegance - R$ 350.00</option>
+                                                    <option value="Terapia Capilar Reconstrutora">Terapia Capilar Reconstrutora - R$ 220.00</option>
+                                                </select>
+                                            </div>
+                                            <div>
+                                                <label class="auth-label">Especialista</label>
+                                                <select id="book-staff" class="booking-select">
+                                                    <option value="Ana Clara">Ana Clara (Hair Stylist)</option>
+                                                    <option value="Juliana Reis">Juliana Reis (Colorimetrista)</option>
+                                                    <option value="Marcos Silva">Marcos Silva (Creative Barber)</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="form-row">
+                                            <div>
+                                                <label class="auth-label">Data</label>
+                                                <input type="date" id="book-date" class="booking-input" required>
+                                            </div>
+                                            <div>
+                                                <label class="auth-label">Horário</label>
+                                                <input type="time" id="book-time" class="booking-input" required>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary" style="align-self: flex-start; padding: 0.7rem 1.8rem; font-size: 0.8rem;">Marcar Horário</button>
+                                    </form>
+                                </div>
+                                
+                                <!-- Active Schedule list -->
+                                <div class="agenda-container" style="background-color: var(--bg-primary); border: 1px solid var(--border-color);">
+                                     <h3 class="card-title" style="border:none; padding:0; margin-bottom: 0.5rem;">Agenda de Compromissos</h3>
+                                     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; gap: 1rem; flex-wrap: wrap;">
+                                         <p style="font-size: 0.85rem; color: var(--color-text-muted); margin: 0;">Acompanhe, remarque ou cancele compromissos em tempo real.</p>
+                                         <div>
+                                             <select id="agenda-filter" onchange="renderAgenda()" class="booking-select" style="width: auto; padding: 0.25rem 1.5rem 0.25rem 0.75rem; font-size: 0.75rem; height: 32px; border-radius: 6px; margin: 0; background-color: var(--bg-secondary); border-color: var(--border-color);">
+                                                 <option value="all">Todos os Agendamentos</option>
+                                                 <option value="today" selected>Hoje</option>
+                                                 <option value="future">Agendamentos Futuros</option>
+                                             </select>
+                                         </div>
+                                     </div>
+                                    <div class="agenda-list" id="dashboard-agenda-list">
+                                        <!-- Bookings loaded here dynamically -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Past Client Testimonials (Always visible at the bottom of overview) -->
+                        <div class="dash-card">
+                            <h3 class="card-title">Depoimentos Recentes de Clientes</h3>
+                            <p style="font-size: 0.85rem; margin-bottom: 1.5rem; color: var(--color-text-muted);">
+                                Depoimentos deixados pelas clientes no seu site profissional da Gravity Tech.
+                            </p>
+                            
+                            <div class="testimonials-grid" id="dashboard-testimonials-list">
+                                <!-- Depoimentos renderizados dinamicamente via JS -->
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- TAB: EQUIPE (All plans, Essencial has limit of 3) -->
+                    <section id="dash-section-equipe" class="dash-section">
+                        <div class="dash-card">
+                            <div class="catalog-header" style="margin-bottom: 2rem;">
+                                <div>
+                                    <h3 class="card-title" style="margin-bottom:0.2rem; border:none; padding:0;">Gestão da Equipe</h3>
+                                    <p>Cadastre e gerencie os profissionais do seu salão.</p>
+                                </div>
+                            </div>
+
+                            <form id="dashboard-staff-form" onsubmit="handleAddStaff(event)" class="booking-form" style="margin-bottom: 2.5rem; background-color: var(--bg-secondary); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                                <h4 style="margin-bottom: 1.25rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;">Cadastrar Novo Profissional</h4>
+                                <div class="form-row">
+                                    <div>
+                                        <label class="auth-label">Nome Completo</label>
+                                        <input type="text" id="staff-name" class="booking-input" placeholder="Ex: Clara Mello" required>
+                                    </div>
+                                    <div>
+                                        <label class="auth-label">Especialidade / Cargo</label>
+                                        <input type="text" id="staff-specialty" class="booking-input" placeholder="Ex: Cabeleireira, Colorista" required>
+                                    </div>
+                                </div>
+                                <div class="form-row" style="margin-top: 1rem; display: flex; align-items: flex-end; gap: 1rem;">
+                                    <div style="flex: 1;">
+                                        <label class="auth-label">Contato (WhatsApp)</label>
+                                        <input type="tel" id="staff-phone" class="booking-input" placeholder="Ex: (11) 99999-9999" required>
+                                    </div>
+                                    <div>
+                                        <button type="submit" class="btn btn-primary" style="height: 42px; padding: 0 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; letter-spacing: 0.05em;">
+                                            Adicionar Profissional
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div>
+                                <h4 style="margin-bottom: 1.5rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.95rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Profissionais da Casa</h4>
+                                <div class="staff-grid" id="staff-list-grid">
+                                    <!-- Dynamic cards populated by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- TAB: SERVICOS (All plans, Essencial has limit of 4) -->
+                    <section id="dash-section-servicos" class="dash-section">
+                        <div class="dash-card">
+                            <div class="catalog-header" style="margin-bottom: 2rem;">
+                                <div>
+                                    <h3 class="card-title" style="margin-bottom:0.2rem; border:none; padding:0;">Gestão de Serviços</h3>
+                                    <p>Cadastre e gerencie os procedimentos e tratamentos capilares oferecidos no salão.</p>
+                                </div>
+                            </div>
+
+                            <form id="dashboard-services-form" onsubmit="handleAddService(event)" class="booking-form" style="margin-bottom: 2.5rem; background-color: var(--bg-secondary); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                                <h4 style="margin-bottom: 1.25rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;">Cadastrar Novo Serviço de Cabelo</h4>
+                                <div class="form-row">
+                                    <div>
+                                        <label class="auth-label">Nome do Serviço</label>
+                                        <input type="text" id="service-name" class="booking-input" placeholder="Ex: Escova Progressiva" required>
+                                    </div>
+                                    <div>
+                                        <label class="auth-label">Preço (R$)</label>
+                                        <input type="number" id="service-price" class="booking-input" placeholder="Ex: 150.00" step="0.01" min="0" required>
+                                    </div>
+                                </div>
+                                <div class="form-row" style="margin-top: 1rem; display: flex; align-items: flex-end; gap: 1rem;">
+                                    <div style="flex: 1;">
+                                        <label class="auth-label">Duração (minutos)</label>
+                                        <input type="number" id="service-duration" class="booking-input" placeholder="Ex: 60" min="1" required>
+                                    </div>
+                                    <div style="flex: 2;">
+                                        <label class="auth-label">Descrição / Detalhes do Procedimento</label>
+                                        <input type="text" id="service-desc" class="booking-input" placeholder="Ex: Hidratação profunda com escova modeladora" required>
+                                    </div>
+                                    <div>
+                                        <button type="submit" class="btn btn-primary" style="height: 42px; padding: 0 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; letter-spacing: 0.05em;">
+                                            Adicionar Serviço
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div>
+                                <h4 style="margin-bottom: 1.5rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.95rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Serviços de Cabelo Cadastrados</h4>
+                                <div class="services-grid" id="services-list-grid">
+                                    <!-- Dynamic cards populated by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- TAB: CATALOGO (Elegance + above) -->
+                    <section id="dash-section-catalogo" class="dash-section">
+                        <!-- Locked container -->
+                        <div class="feature-locked-screen feature-lock-fallback-elegance">
+                            <div class="lock-screen-icon">
+                                <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                            </div>
+                            <h3>Catálogo de Produtos</h3>
+                            <p>Exiba seus produtos profissionais (shampoos, máscaras, óleos) e impulsione vendas. Recurso disponível a partir do <strong>Plano Elegance</strong>.</p>
+                            <button onclick="requestUpgrade()" class="btn btn-primary">Solicitar Upgrade de Plano</button>
+                        </div>
+
+                        <!-- Active container -->
+                        <!-- Active container -->
+                        <div class="dash-card feature-container-elegance">
+                            <div class="catalog-header" style="margin-bottom: 2rem;">
+                                <div>
+                                    <h3 class="card-title" style="margin-bottom:0.2rem; border:none; padding:0;">Catálogo de Cosméticos Profissionais</h3>
+                                    <p>Exibição e gestão de linhas exclusivas do seu salão no seu site.</p>
+                                </div>
+                                <div class="catalog-actions">
+                                    <span class="firebase-badge" style="background-color: var(--color-gold-light); color: var(--color-bronze); align-self:center;">Plano Elegance</span>
+                                </div>
+                            </div>
+
+                            <!-- NEW: Product Registration Form -->
+                            <form id="dashboard-catalog-form" onsubmit="handleAddCatalogProduct(event)" class="booking-form" style="margin-bottom: 2.5rem; background-color: var(--bg-secondary); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border-color);">
+                                <h4 style="margin-bottom: 1.25rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.9rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;">Cadastrar Novo Produto de Cabelo</h4>
+                                <div class="form-row">
+                                    <div style="flex: 2;">
+                                        <label class="auth-label">Nome do Produto</label>
+                                        <input type="text" id="catalog-product-name" class="booking-input" placeholder="Ex: Sérum Capilar Reconstrutor" required>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <label class="auth-label">Preço de Venda (R$)</label>
+                                        <input type="number" id="catalog-product-price" class="booking-input" placeholder="Ex: 89.90" step="0.01" min="0" required>
+                                    </div>
+                                </div>
+                                <div class="form-row" style="margin-top: 1rem; display: flex; align-items: flex-end; gap: 1rem;">
+                                    <div style="flex: 1.8;">
+                                        <label class="auth-label">Breve Descrição (focada em cabelos)</label>
+                                        <input type="text" id="catalog-product-desc" class="booking-input" placeholder="Ex: Hidratação instantânea com proteção térmica e filtro UV" required>
+                                    </div>
+                                    <div style="flex: 1.2;">
+                                        <label class="auth-label">Foto do Produto (Câmera / Arquivo)</label>
+                                        <input type="file" id="catalog-product-file" class="booking-input" accept="image/*" style="padding-top: 8px;">
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <label class="auth-label">Ícone (Fallback)</label>
+                                        <select id="catalog-product-type" class="booking-select">
+                                            <option value="oil">Frasco de Óleo / Sérum</option>
+                                            <option value="shampoo">Frasco de Shampoo</option>
+                                            <option value="mask">Pote de Máscara</option>
+                                        </select>
+                                    </div>
+                                    <div style="flex: 1;">
+                                        <label class="auth-label">Disponibilidade</label>
+                                        <select id="catalog-product-status" class="booking-select">
+                                            <option value="in">Disponível</option>
+                                            <option value="out">Esgotado</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <button type="submit" class="btn btn-primary" style="height: 42px; padding: 0 1.5rem; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; letter-spacing: 0.05em;">
+                                            Cadastrar Produto
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <!-- NEW: Premium Live Customizer and Browser Preview -->
+                            <div style="background-color: var(--bg-secondary); padding: 1.5rem; border-radius: 12px; margin-bottom: 2.5rem; border: 1px solid var(--border-color);">
+                                <h4 style="font-size: 0.95rem; margin-bottom: 1.2rem; font-family: var(--font-sans); color: var(--color-bronze); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Visualização & Customização da Vitrine Online</h4>
+                                <div class="customizer-layout-container">
+                                    <div class="customizer-options-panel">
+                                        <div class="customizer-option-group">
+                                            <span class="auth-label" style="margin-bottom: 0.5rem; display: block; font-size: 0.8rem; color: var(--color-text);">Cor de Destaque do Site:</span>
+                                            <div class="theme-color-row">
+                                                <div onclick="setCatalogAccentColor('#C5A880')" class="color-option active" style="background-color: #C5A880;" id="accent-opt-gold"></div>
+                                                <div onclick="setCatalogAccentColor('#9A7B56')" class="color-option" style="background-color: #9A7B56;" id="accent-opt-bronze"></div>
+                                                <div onclick="setCatalogAccentColor('#333333')" class="color-option" style="background-color: #333333;" id="accent-opt-dark"></div>
+                                                <div onclick="setCatalogAccentColor('#8C2D19')" class="color-option" style="background-color: #8C2D19;" id="accent-opt-red"></div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="customizer-option-group" style="margin-top: 1.25rem;">
+                                            <span class="auth-label" style="margin-bottom: 0.5rem; display: block; font-size: 0.8rem; color: var(--color-text);">Layout da Vitrine:</span>
+                                            <div class="customizer-btn-row">
+                                                <button onclick="setCatalogLayout('grid')" id="btn-layout-grid" class="customizer-btn active">Grade Moderna</button>
+                                                <button onclick="setCatalogLayout('list')" id="btn-layout-list" class="customizer-btn">Lista Compacta</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="customizer-option-group" style="margin-top: 1.25rem;">
+                                            <span class="auth-label" style="margin-bottom: 0.5rem; display: block; font-size: 0.8rem; color: var(--color-text);">Estilo do Botão:</span>
+                                            <div class="customizer-btn-row">
+                                                <button onclick="setCatalogButtonShape('rounded')" id="btn-shape-rounded" class="customizer-btn active">Borda Suave</button>
+                                                <button onclick="setCatalogButtonShape('pill')" id="btn-shape-pill" class="customizer-btn">Pill / Cápsula</button>
+                                                <button onclick="setCatalogButtonShape('sharp')" id="btn-shape-sharp" class="customizer-btn">Reto / Clean</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="customizer-preview-container">
+                                        <span class="auth-label" style="margin-bottom: 0.5rem; display: block; font-size: 0.8rem; color: var(--color-text); text-align: center;">Simulador do Site ao Vivo</span>
+                                        <div class="mock-website-frame">
+                                            <div class="mock-website-header">
+                                                <span class="mock-dot" style="background-color: #ff5f56;"></span>
+                                                <span class="mock-dot" style="background-color: #ffbd2e;"></span>
+                                                <span class="mock-dot" style="background-color: #27c93f;"></span>
+                                                <div class="mock-url-bar">aura.gravity.com/catalogo</div>
+                                            </div>
+                                            <div class="mock-website-body" id="mock-catalog-website-body">
+                                                <!-- Dynamic preview rendered via JS -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 style="margin-bottom: 1.5rem; font-family: var(--font-sans); color: var(--color-bronze); font-size: 0.95rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Gerenciamento de Produtos do Catálogo</h4>
+                                <div class="catalog-grid" id="catalog-products-list">
+                                    <!-- Products list injected via JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+
+                    <!-- TAB: LOJA VIRTUAL & PAYMENTS (Diamond only) -->
+                    <section id="dash-section-lojavirtual" class="dash-section">
+                        <!-- Locked container -->
+                        <div class="feature-locked-screen feature-lock-fallback-diamond">
+                            <div class="lock-screen-icon">
+                                <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                            </div>
+                            <h3>Loja Virtual & Vendas Online</h3>
+                            <p>Venda seus produtos direto pelo site com carrinho e checkout de pagamento integrados. Recurso disponível no <strong>Plano Diamond</strong>.</p>
+                            <button onclick="requestUpgrade()" class="btn btn-primary">Solicitar Upgrade para Diamond</button>
+                        </div>
+
+                        <!-- Active container -->
+                        <div class="dash-card feature-container-diamond">
+                            <h3 class="card-title">Simulador de Loja Virtual (Checkout de Pagamento) <span class="firebase-badge" style="background-color: #fef3c7; color: #b45309; margin-left: 10px;">Plano Diamond</span></h3>
+                            <p style="margin-bottom: 2rem;">Simule o carrinho de compras e o checkout de pagamentos online que seus clientes utilizarão para comprar produtos.</p>
+                            
+                            <div class="store-layout">
+                                <div>
+                                    <h4 style="font-size: 1.1rem; margin-bottom: 1rem; color: var(--color-gold);">Produtos para Compra Rápida</h4>
+                                    <div class="catalog-grid" id="store-products-list">
+                                        <!-- Interactive store products -->
+                                    </div>
+                                </div>
+                                
+                                <div class="cart-box">
+                                    <h4 style="font-size: 1.1rem; color: var(--color-text-main);">Carrinho de Compras</h4>
+                                    <div class="cart-items" id="store-cart-list">
+                                        <div class="cart-empty">Nenhum produto no carrinho.</div>
+                                    </div>
+                                    <div class="cart-total-row">
+                                        <span>Total:</span>
+                                        <span id="cart-total-value">R$ 0,00</span>
+                                    </div>
+                                    <button onclick="handleStoreCheckout()" id="btn-checkout" class="btn btn-primary" style="width:100%; margin-top: 1.5rem; font-size: 0.8rem;" disabled>Pagar Online (Simular Checkout)</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Fidelity program container -->
+                        <div class="dash-card feature-container-diamond" style="margin-top: 2rem;">
+                            <h3 class="card-title">Programa de Fidelidade Digital</h3>
+                            <p style="margin-bottom: 1.5rem;">Crie cartões de selo digitais para incentivar suas clientes a voltarem mais vezes.</p>
+                            
+                            <div class="loyalty-progress-container">
+                                <h4 style="font-size: 1.2rem; color: var(--color-text-main); margin-bottom: 0.5rem;">Seu Cartão Fidelidade Ativo</h4>
+                                <p style="font-size: 0.85rem; margin-bottom: 1.5rem;">Junte 10 selos e ganhe 1 hidratação gratuita!</p>
+                                
+                                <div class="stamp-grid" id="loyalty-stamp-grid">
+                                    <div class="stamp-slot active">1</div>
+                                    <div class="stamp-slot active">2</div>
+                                    <div class="stamp-slot active">3</div>
+                                    <div class="stamp-slot">4</div>
+                                    <div class="stamp-slot">5</div>
+                                    <div class="stamp-slot">6</div>
+                                    <div class="stamp-slot">7</div>
+                                    <div class="stamp-slot">8</div>
+                                    <div class="stamp-slot">9</div>
+                                    <div class="stamp-slot">10</div>
+                                </div>
+                                <button onclick="addLoyaltyStamp()" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.5rem 1.2rem;">Simular Ganho de Selo (Cliente)</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- TAB: MESSAGES AUTOMATIONS (Diamond only) -->
+                    <section id="dash-section-whatsapp" class="dash-section">
+                        <!-- Locked container -->
+                        <div class="feature-locked-screen feature-lock-fallback-diamond">
+                            <div class="lock-screen-icon">
+                                <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                            </div>
+                            <h3>Automação de WhatsApp</h3>
+                            <p>Envie mensagens automatizadas de lembrete de agendamento e campanhas promocionais. Disponível no <strong>Plano Diamond</strong>.</p>
+                            <button onclick="requestUpgrade()" class="btn btn-primary">Solicitar Upgrade para Diamond</button>
+                        </div>
+
+                        <!-- Active container -->
+                        <div class="dash-card feature-container-diamond">
+                            <h3 class="card-title">Automação de Mensagens via WhatsApp</h3>
+                            <p style="margin-bottom: 2rem;">Evite faltas de clientes simulando mensagens instantâneas disparadas automaticamente pelo sistema da Gravity Tech.</p>
+                            
+                            <div class="whatsapp-sim">
+                                <div class="wa-header">
+                                    <div class="wa-avatar">G</div>
+                                    <div>
+                                        <div style="font-weight:600; font-size:0.9rem;">Assistente Virtual Gravity</div>
+                                        <div style="font-size:0.7rem; opacity:0.8;">Online</div>
+                                    </div>
+                                </div>
+                                <div class="wa-chat-area" id="wa-chat-box">
+                                    <div class="wa-message wa-msg-received">
+                                        Olá! Eu sou o assistente do salão. Como posso ajudar?
+                                        <div class="wa-time">14:00</div>
+                                    </div>
+                                    <!-- Triggered messages here -->
+                                </div>
+                                <div class="wa-actions">
+                                    <button onclick="sendWaAutomation('confirm')" class="wa-btn">Simular Lembrete de Agendamento</button>
+                                    <button onclick="sendWaAutomation('promo')" class="wa-btn">Simular Promoção da Semana</button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================================== -->
+    <!-- 4. MODALS & TOAST SYSTEM                                 -->
+    <!-- ======================================================== -->
+    
+    <!-- Modal: Feedback do Teste Elegance -->
+    <div id="feedback-modal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 style="font-family: var(--font-sans); font-size: 1.1rem; font-weight:600; letter-spacing:0.05em; text-transform:uppercase;">Avaliação do Sistema Elegance</h3>
+                <button onclick="closeFeedbackModal()" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Sua avaliação nos ajuda a polir e otimizar os recursos do painel administrativo. Deixe suas observações para a equipe Gravity Tech.</p>
+                
+                <form id="feedback-form" onsubmit="submitFeedbackForm(event)">
+                    <div style="margin-bottom: 1.5rem; text-align: center;">
+                        <label class="auth-label" style="text-align: center;">Como você avalia os recursos do Plano Elegance?</label>
+                        <div class="rating-container">
+                            <span onclick="setRatingStars(1)" class="star" data-value="1">★</span>
+                            <span onclick="setRatingStars(2)" class="star" data-value="2">★</span>
+                            <span onclick="setRatingStars(3)" class="star" data-value="3">★</span>
+                            <span onclick="setRatingStars(4)" class="star" data-value="4">★</span>
+                            <span onclick="setRatingStars(5)" class="star" data-value="5">★</span>
+                        </div>
+                        <input type="hidden" id="feedback-stars-value" value="0" required>
+                    </div>
+
+                    <div class="auth-form-group">
+                        <label class="auth-label">O que você mais gostou ou o que podemos melhorar?</label>
+                        <textarea id="feedback-comment" class="booking-input" rows="4" placeholder="Escreva aqui suas sugestões..." style="resize:none; border-radius:12px;" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Avaliação do Plano</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Upgrade Plan Request Contact -->
+    <div id="upgrade-modal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 style="font-family: var(--font-sans); font-size: 1.1rem; font-weight:600; letter-spacing:0.05em; text-transform:uppercase;">Solicitação de Upgrade</h3>
+                <button onclick="closeUpgradeModal()" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <div class="lock-screen-icon" style="margin-bottom: 1.5rem;">
+                    <svg viewBox="0 0 24 24" style="width: 32px; height: 32px; fill: var(--color-gold);"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                </div>
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.8rem;">Deseja expandir as funções digitais do seu salão?</h4>
+                <p style="font-size: 0.9rem; margin-bottom: 2rem; color: var(--color-text-muted);">
+                    Fale agora com a equipe comercial da Gravity Tech para migrar de assinatura e desbloquear recursos avançados no seu painel.
+                </p>
+                <div style="display:flex; flex-direction:column; gap: 0.8rem;">
+                    <button onclick="simulateUpgradeWhatsAppContact()" class="btn btn-primary">Falar no WhatsApp (Suporte Gravity)</button>
+                    <button onclick="closeUpgradeModal()" class="btn btn-secondary">Continuar Navegando</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Reschedule / Modify Booking -->
+    <div id="reschedule-modal" class="modal-overlay">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 style="font-family: var(--font-sans); font-size: 1.1rem; font-weight:600; letter-spacing:0.05em; text-transform:uppercase;">Modificar Agendamento</h3>
+                <button onclick="closeRescheduleModal()" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="reschedule-form" onsubmit="handleSaveReschedule(event)">
+                    <input type="hidden" id="edit-booking-id">
+                    
+                    <div class="auth-form-group" style="margin-bottom: 1rem;">
+                        <label class="auth-label">Nome da Cliente</label>
+                        <input type="text" id="edit-book-client" class="booking-input" required>
+                    </div>
+                    
+                    <div class="auth-form-group" style="margin-bottom: 1rem;">
+                        <label class="auth-label">Telefone de Contato</label>
+                        <input type="text" id="edit-book-phone" class="booking-input" required>
+                    </div>
+
+                    <div class="form-row" style="margin-bottom: 1rem; display: flex; gap: 1rem;">
+                        <div style="flex: 1;">
+                            <label class="auth-label">Serviço</label>
+                            <select id="edit-book-service" class="booking-select" required>
+                                <!-- Dynamically populated in JS -->
+                            </select>
+                        </div>
+                        <div style="flex: 1;">
+                            <label class="auth-label">Especialista</label>
+                            <select id="edit-book-staff" class="booking-select" required>
+                                <!-- Dynamically populated in JS -->
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row" style="margin-bottom: 1.5rem; display: flex; gap: 1rem;">
+                        <div style="flex: 1;">
+                            <label class="auth-label">Data</label>
+                            <input type="date" id="edit-book-date" class="booking-input" required>
+                        </div>
+                        <div style="flex: 1;">
+                            <label class="auth-label">Horário</label>
+                            <input type="time" id="edit-book-time" class="booking-input" required>
+                        </div>
+                    </div>
+
+                    <div style="display:flex; gap: 0.8rem; margin-top: 1.5rem;">
+                        <button type="submit" class="btn btn-primary" style="flex:1; height: 42px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem;">Salvar Alterações</button>
+                        <button type="button" onclick="closeRescheduleModal()" class="btn btn-secondary" style="flex:1; height: 42px; display: flex; align-items: center; justify-content: center; font-size: 0.8rem;">Cancelar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas for Confetti -->
+    <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+
+    <!-- ======================================================== -->
+    <!-- Lógica de Simulação de Desenvolvedor (Hidden Helper for Demos) -->
+    <!-- ======================================================== -->
+    <!-- Este botão flutuante e discreto fica apenas no rodapé do painel para o desenvolvedor demonstrar outros planos durante a apresentação -->
+    <div style="position: fixed; bottom: 10px; left: 10px; z-index: 10000; opacity: 0.05; transition: opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.05'">
+        <select onchange="changeSimulatedPlan(this.value)" style="padding: 5px; font-size: 10px; background: #fff; border: 1px solid #ccc; border-radius: 4px;">
+            <option value="">Trocar Plano (Modo Demo)...</option>
+            <option value="essencial">Essencial</option>
+            <option value="elegance-trial">Elegance Trial</option>
+            <option value="elegance-trial-expired">Elegance Trial (Expirado)</option>
+            <option value="elegance">Elegance</option>
+            <option value="diamond">Diamond</option>
+        </select>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
